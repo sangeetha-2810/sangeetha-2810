@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sangeetha Priya
 
-<!--
-**sangeetha-2810/sangeetha-2810** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help businesses get software set up and working, from the first requirement call to go-live and support.
 
-Here are some ideas to get you started:
+## What I do
+- SaaS implementation and onboarding
+- API integrations and workflow automation
+- Data migration and user training
+- Post-launch support
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+3.5 years working with B2B clients across India, Australia, the US and the UK.
+
+## Tools
+REST APIs, Deluge, Python, Java, HTML, CSS, CRM and helpdesk platforms
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/sangeetha-priya-16b1441b6)
